@@ -19,7 +19,8 @@ project name its effect on both sides.
 | [`CHARTER-2026-10-18.md`](CHARTER-2026-10-18.md) | **The charter in force**: the aim, the name, what this work takes up and adds, why care is owed under both readings, four guards, the core as a bet in two parts and how it can be lost, the admission rule and its controls | **Never.** Frozen and timestamped; a revision is a new file |
 | [`CHARTER-2026-10-17.md`](CHARTER-2026-10-17.md) | The second charter, superseded before any hard case was filed, when the first redesign attempt raised four questions it did not answer | **Never** |
 | [`CHARTER.md`](CHARTER.md) | The first charter (2026-10-16), superseded after the cold read; kept so the change can be checked | **Never** |
-| [`GOVERNANCE.md`](GOVERNANCE.md) | Who decides, what happens when no one can, how a sent hard case is answered, how anyone contests a ruling, and the record | **Never.** Frozen and timestamped |
+| [`GOVERNANCE-2026-12-07.md`](GOVERNANCE-2026-12-07.md) | **The governance in force**: who decides, what happens when no one can, how a sent hard case is answered, how anyone contests a ruling, the record, and how every funder is bound (§9) | **Never.** Frozen and timestamped |
+| [`GOVERNANCE.md`](GOVERNANCE.md) | The first governance (2026-10-17), superseded on 2026-12-07 by the revision that added §9 (funders); §1–§8 unchanged | **Never** |
 | `projects/<slug>/` | One folder per project, entering only with its pre-registration (a test) or its argument, results beside it whatever they show | Frozen once written |
 | `hard-cases/` | One file per hard case; three standing stop the work (charter §6). `00-declared-*` is the one trade chosen in advance, never counted | Frozen once written |
 | `redesigns/` | One file per pair met by a design, at any attempt, so wins are counted as well as losses | Frozen once written |
@@ -62,8 +63,8 @@ as met; the annual report says why each is still open.
   eIDAS-qualified, and a check on every push fails if any frozen file no longer matches its proof: see
   [`TIMESTAMPS.md`](TIMESTAMPS.md). A timestamp proves when a text existed, never that it is right.
 - **Send a hard case.** If you know a safety requirement and a welfare requirement that no design can meet together,
-  open an issue. Within 30 days you get an acknowledgment and an answer or a date for one (`GOVERNANCE.md` §3).
+  open an issue. Within 30 days you get an acknowledgment and an answer or a date for one (`GOVERNANCE-2026-12-07.md` §3).
 - **Contest a ruling.** Any admission, hard case, redesign, dissolution or "not a hard case" can be contested by
-  opening an issue; it is listed above until answered (`GOVERNANCE.md` §4).
+  opening an issue; it is listed above until answered (`GOVERNANCE-2026-12-07.md` §4).
 
 The text is dedicated to the public domain under [CC0 1.0](LICENSE).

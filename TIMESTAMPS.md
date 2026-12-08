@@ -40,6 +40,36 @@ ots verify CHARTER.md.ots
 
 *Stamps, rotations and checks are recorded here, newest first.*
 
+### 2026-12-07 — `GOVERNANCE-2026-12-07.md` stamped; `GOVERNANCE.md` superseded
+
+**Why a revision.** Grants for this work had begun to be found, and nothing here said how a funder is bound. Thon Ly
+ruled the terms (2026-11-07, for a funder founded by the same person; 2026-11-09, for any funder; 2026-12-07, that a
+funder never chooses the work). They are a new section, §9 · Funders; §1–§8 are unchanged, byte for byte.
+
+**The review.** One cold round on the draft, by reviewers from two outside model families and a memory-less
+same-family control. A third outside family could not be reached that day (its account had no credit); §7 asks for
+outside families and two read. The usual same-family control could not run for the same reason, so a memory-less reader
+of the same family, which had first passed this project's known-defect control the same day, read the identical text
+in its place. Thon Ly ruled the triage (2026-12-07: *"accept 1–3"*, then *"accept, push"*). No hostile human reader
+from either side has yet been found; the human round is owed for this revision and the one before it (§7).
+
+**What changed** (4 accepted, 2 rejected, the rest deferred):
+- *"Every funder is bound the same way" sat beside a rule only a related funder follows* (one) → every funder is bound
+  by every rule, and a related funder by one more.
+- *§9 credited its new annual-report contents to §8, which this revision leaves unchanged* (one) → the report *also*
+  names funders, by §9's own word.
+- *Nothing in §9 binds anyone but the decider* (both outside families) → anyone may contest a breach as §4 allows,
+  checking any payment against the rules and, for a related funder, its published formula.
+- *The header read as if this file had been edited* (the control) → it now says it revises `GOVERNANCE.md`.
+- Rejected: a dissolution by argument has no status row (the "met" row already includes a dissolution); a missing
+  limits section (a governance file states procedure; the charter carries the stopping rule).
+- **Deferred to the next revision of §1–§4, not answered here:** all three readers named §2's *"Inaction is not neutral
+  … so the default is caution"* as the weakest paragraph, arguing that a pause is itself a bet on one side; §2's *"the
+  only change permitted is stopping"* sits beside duties it also imposes (recording a sent case, the README line); §1's
+  sangha has no stated quorum or check against capture; two failed redesigns, and a dissolution that stands when no one
+  objects in 30 days, are weak evidence. From §9 itself: a funder can still steer by choosing which already-chosen
+  project to pay for, and a breach after money is taken has no stated consequence.
+
 ### 2026-10-18 — `CHARTER-2026-10-18.md` stamped; `CHARTER-2026-10-17.md` superseded
 
 **Why a revision one day later, and before any hard case.** The first redesign attempt on our own first pair
